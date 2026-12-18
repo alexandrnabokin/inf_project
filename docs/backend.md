@@ -1,4 +1,4 @@
-# AI Recipe Assistant — Backend
+# AI Kitchen · API
 
 Сервер на FastAPI: принимает фото, возвращает продукты, подбирает рецепты с
 исключениями и лимитом, отдаёт карточку рецепта. Интерфейс AI Kitchen получает
@@ -70,7 +70,7 @@ curl http://127.0.0.1:8000/api/v1/ping
 
 curl http://127.0.0.1:8000/api/v1/products
 
-curl -X POST -F "file=@photo.jpg;type=image/jpeg" \
+curl -X POST -F "file=@QwenVLModule/photo.jpg;type=image/jpeg" \
   http://127.0.0.1:8000/api/v1/recognize
 
 curl -X POST http://127.0.0.1:8000/api/v1/recipes/search \
@@ -82,5 +82,5 @@ curl http://127.0.0.1:8000/api/v1/recipes/R02
 
 ## Распознавание
 
-Для работы с фото нужен локальный Ollama с qwen2.5vl:7b. Инструкция в README.md.
+Для работы с фото нужен локальный Ollama с qwen2.5vl:7b. [Инструкция по настройке](../README.md#распознавание-фото).
 При недоступности модели API возвращает 503. Поиск по ручному вводу остаётся доступен.

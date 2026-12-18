@@ -4,7 +4,9 @@ from __future__ import annotations
 import hashlib
 import html
 import os
+from base64 import b64encode
 from io import BytesIO
+from pathlib import Path
 from urllib.parse import urlsplit
 
 import streamlit as st
@@ -31,235 +33,8 @@ SCREENS: dict[str, tuple[int, str]] = {
     "recipe": (5, "Рецепт"),
 }
 
-CSS = """
-<style>
-:root {
-    --ink: #27322D;
-    --muted: #6E7772;
-    --green: #357354;
-    --green-dark: #285B42;
-    --line: #DDE1DA;
-    --card: #FFFFFF;
-}
-
-.stApp {
-    background: #F3F1EC;
-}
-
-header[data-testid="stHeader"] {
-    display: none;
-}
-
-.block-container {
-    max-width: 720px;
-    padding-top: 2rem;
-    padding-bottom: 4rem;
-}
-
-h1 {
-    color: var(--ink) !important;
-    font-size: 2rem !important;
-    font-weight: 750 !important;
-    letter-spacing: -0.02em;
-    line-height: 1.18 !important;
-    padding-bottom: 0.15rem;
-}
-
-h2, h3 {
-    color: var(--ink) !important;
-    letter-spacing: -0.01em;
-}
-
-.brand {
-    color: #2D4739;
-    font-size: 1.05rem;
-    font-weight: 750;
-    letter-spacing: 0.01em;
-    margin-bottom: 0.1rem;
-}
-
-.brand-mark {
-    display: inline-block;
-    width: 9px;
-    height: 9px;
-    border-radius: 50%;
-    background: var(--green);
-    margin-right: 9px;
-    vertical-align: 1px;
-}
-
-.lead {
-    color: var(--muted);
-    font-size: 1rem;
-    line-height: 1.55;
-    margin-top: -0.35rem;
-    margin-bottom: 1.1rem;
-}
-
-.note {
-    background: #F7F3E8;
-    border-left: 3px solid #B7A15E;
-    border-radius: 4px;
-    color: #5F5844;
-    font-size: 0.9rem;
-    line-height: 1.45;
-    margin: 0.55rem 0 0.9rem;
-    padding: 0.7rem 0.85rem;
-}
-
-.note-success {
-    background: #EEF5EF;
-    border-left-color: #5C8F6E;
-    color: #365542;
-}
-
-.match-head {
-    align-items: baseline;
-    color: var(--muted);
-    display: flex;
-    font-size: 0.86rem;
-    justify-content: space-between;
-    margin-top: 0.65rem;
-}
-
-.match-value {
-    color: var(--ink);
-    font-weight: 700;
-}
-
-.match-track {
-    background: #E1E5DE;
-    border-radius: 4px;
-    height: 6px;
-    margin-top: 0.35rem;
-    margin-bottom: 0.45rem;
-    overflow: hidden;
-}
-
-.match-fill {
-    background: var(--green);
-    height: 100%;
-}
-
-.product-line {
-    color: var(--ink);
-    font-size: 0.94rem;
-    line-height: 1.5;
-    margin: 0.35rem 0 0.35rem;
-}
-
-.product-line .label {
-    color: var(--muted);
-}
-
-.ingredients-table {
-    border-collapse: collapse;
-    font-size: 0.94rem;
-    margin: 0.25rem 0 0.75rem;
-    width: 100%;
-}
-
-.ingredients-table th {
-    border-bottom: 1px solid var(--line);
-    color: var(--muted);
-    font-size: 0.78rem;
-    font-weight: 600;
-    letter-spacing: 0.03em;
-    padding: 0 0.5rem 0.45rem 0;
-    text-align: left;
-    text-transform: uppercase;
-}
-
-.ingredients-table td {
-    border-bottom: 1px solid #E8EBE5;
-    padding: 0.55rem 0.5rem 0.55rem 0;
-    vertical-align: top;
-}
-
-.ingredients-table td:last-child,
-.ingredients-table th:last-child {
-    padding-right: 0;
-    white-space: nowrap;
-}
-
-.ingredients-table .amount {
-    color: var(--muted);
-    white-space: nowrap;
-}
-
-.ing-status-ok {
-    color: var(--green);
-    font-weight: 600;
-}
-
-.ing-status-buy {
-    color: #9A4C32;
-    font-weight: 600;
-}
-
-.ing-status-optional {
-    color: var(--muted);
-}
-
-.steps {
-    margin-top: 0.3rem;
-    padding-left: 1.25rem;
-}
-
-.steps li {
-    line-height: 1.55;
-    margin-bottom: 0.5rem;
-}
-
-.source-link {
-    color: var(--green) !important;
-    display: block;
-    font-weight: 600;
-    line-height: 1.5;
-    margin-bottom: 0.25rem;
-    text-decoration: none !important;
-}
-
-.source-link:hover {
-    text-decoration: underline !important;
-}
-
-div[data-testid="stImage"] img {
-    display: block;
-    margin: 0 auto;
-    max-height: 360px;
-    max-width: 100%;
-    width: auto !important;
-}
-
-div.stButton > button {
-    border-radius: 10px;
-    font-weight: 600;
-}
-
-div.stButton > button[kind="primary"] {
-    background: var(--green);
-    border-color: var(--green);
-}
-
-div.stButton > button[kind="primary"]:hover {
-    background: var(--green-dark);
-    border-color: var(--green-dark);
-}
-
-@media (max-width: 640px) {
-    .block-container {
-        padding-left: 1rem;
-        padding-right: 1rem;
-        padding-top: 1.15rem;
-    }
-
-    h1 {
-        font-size: 1.7rem !important;
-    }
-}
-</style>
-"""
+ASSETS = Path(__file__).resolve().parent / "assets"
+HARVEST = b64encode((ASSETS / "harvest.svg").read_bytes()).decode("ascii")
 
 
 def api_base_url() -> str:
@@ -383,12 +158,17 @@ def names_text(
 
 def render_header(screen: str) -> None:
     step, label = SCREENS[screen]
-    st.markdown(
-        '<div class="brand"><span class="brand-mark"></span>AI Kitchen</div>',
-        unsafe_allow_html=True,
+    total = len(SCREENS)
+    segments = "".join(
+        '<span class="filled"></span>' if i < step else "<span></span>"
+        for i in range(total)
     )
-    st.caption(f"Шаг {step} из 5 · {label}")
-    st.divider()
+    st.html(
+        '<div class="masthead"><div class="brand"><span>AI</span> Kitchen</div>'
+        f'<img alt="" src="data:image/svg+xml;base64,{HARVEST}"></div>'
+        f'<div class="stage">{label}<span>Шаг {step} из {total}</span></div>'
+        f'<div class="stage-track" aria-hidden="true">{segments}</div>'
+    )
 
 
 def is_supported_image(file_bytes: bytes) -> bool:
@@ -461,13 +241,13 @@ def mark_products_prepared() -> None:
 def render_photo_screen(repo: CatalogRepository) -> None:
     st.title("Подбор рецептов")
     st.markdown(
-        '<p class="lead">Загрузите фотографию продуктов или выберите продукты '
-        'вручную. Перед поиском список можно проверить и изменить.</p>',
+        '<p class="lead">Что есть на кухне? Загрузите фото или выберите продукты '
+        'вручную. На следующем шаге можно уточнить список.</p>',
         unsafe_allow_html=True,
     )
 
     uploaded_file = st.file_uploader(
-        "Фотография холодильника или продуктов",
+        "Фото продуктов · JPG или PNG до 10 МБ",
         type=["jpg", "jpeg", "png"],
         help="JPG, JPEG или PNG размером до 10 МБ.",
         key="photo_uploader",
@@ -568,8 +348,8 @@ def render_photo_screen(repo: CatalogRepository) -> None:
 def render_products_screen(repo: CatalogRepository) -> None:
     st.title("Продукты")
     st.markdown(
-        '<p class="lead">Проверьте список и отметьте продукты, которые есть '
-        'в наличии. Это список, по которому будет выполняться подбор.</p>',
+        '<p class="lead">Отметьте продукты, которые есть дома. '
+        'Если использовали фото, проверьте результат распознавания.</p>',
         unsafe_allow_html=True,
     )
 
@@ -798,7 +578,7 @@ def render_results_screen(repo: CatalogRepository) -> None:
     )
 
     for result in results:
-        with st.container(border=True):
+        with st.container(border=True, key=f"dish_{result.recipe_id}"):
             st.subheader(result.name)
             st.caption(
                 f"{result.cooking_time} мин · {result.servings} "
@@ -1009,11 +789,12 @@ def render_recipe_screen(repo: CatalogRepository) -> None:
 
 def main() -> None:
     st.set_page_config(
-        page_title="AI Kitchen",
+        page_title="AI Kitchen · Подбор рецептов",
+        page_icon="🍳",
         layout="centered",
         initial_sidebar_state="collapsed",
     )
-    st.markdown(CSS, unsafe_allow_html=True)
+    st.html(ASSETS / "kitchen.css")
     init_state()
 
     try:
