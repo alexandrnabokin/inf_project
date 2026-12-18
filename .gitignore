@@ -1,0 +1,14 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.ruff_cache/
+.pytest_cache/
+.DS_Store
+.streamlit/secrets.toml
+
+# ML artifacts and generated outputs
+models/*
+!models/README.md
+results/predictions/

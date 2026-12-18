@@ -1,0 +1,493 @@
+{
+  "recipes": [
+    {
+      "recipe_id": "R01",
+      "name": "Рисовый омлет",
+      "servings": 2,
+      "cooking_time": 20,
+      "instructions": [
+        "Отварить рис до готовности в воде.",
+        "Взбить яйца и смешать с рисом.",
+        "Выложить смесь на антипригарную сковороду без масла. Готовить под крышкой на слабом огне до полного схватывания яиц."
+      ],
+      "sources": [
+        {
+          "title": "How to make egg-fried rice",
+          "url": "https://www.bbcgoodfood.com/howto/guide/how-make-egg-fried-rice"
+        }
+      ]
+    },
+    {
+      "recipe_id": "R02",
+      "name": "Рис с морковью и луком",
+      "servings": 2,
+      "cooking_time": 25,
+      "instructions": [
+        "Промыть и отварить рис в воде.",
+        "Очистить и нарезать лук и морковь.",
+        "Припустить овощи под крышкой с небольшим количеством воды до мягкости.",
+        "Добавить отваренный рис и прогреть.",
+        "При наличии добавить измельчённую зелень."
+      ],
+      "sources": [
+        {
+          "title": "Vegetable Fried Rice",
+          "url": "https://www.bmc.org/sites/default/files/Programs___Services/Programs_for_Adults/Food_Demonstration_Kitchen/field_Attachments/n-Fried-Rice.pdf"
+        }
+      ]
+    },
+    {
+      "recipe_id": "R03",
+      "name": "Рис с горошком и кукурузой",
+      "servings": 2,
+      "cooking_time": 20,
+      "instructions": [
+        "Отварить рис в воде.",
+        "Горошек и кукурузу отварить до готовности, если они сырые или замороженные; консервированные отцедить.",
+        "Смешать овощи с рисом и прогреть."
+      ],
+      "sources": [
+        {
+          "title": "Peas and corn pilau rice",
+          "url": "https://www.bhf.org.uk/informationsupport/support/healthy-living/healthy-eating/recipe-finder/peas-and-corn-pilau-rice"
+        }
+      ]
+    },
+    {
+      "recipe_id": "R04",
+      "name": "Рис с морковью и арахисом",
+      "servings": 2,
+      "cooking_time": 25,
+      "instructions": [
+        "Отварить рис в воде.",
+        "Очистить и натереть морковь, припустить в небольшом количестве воды до мягкости.",
+        "Измельчить готовый к употреблению очищенный арахис.",
+        "Смешать рис, морковь и арахис, прогреть. При наличии добавить зелень."
+      ],
+      "sources": [
+        {
+          "title": "Carrot Rice with Peanuts",
+          "url": "https://www.food.com/recipe/carrot-rice-with-peanuts-15656"
+        }
+      ]
+    },
+    {
+      "recipe_id": "R05",
+      "name": "Картофельный омлет",
+      "servings": 2,
+      "cooking_time": 35,
+      "instructions": [
+        "Очистить картофель и лук, тонко нарезать.",
+        "Готовить овощи в растительном масле на умеренном огне до мягкости.",
+        "Взбить яйца, при желании добавить соль и смешать с овощами.",
+        "Вернуть смесь на сковороду и готовить под крышкой на слабом огне до полного схватывания яиц."
+      ],
+      "sources": [
+        {
+          "title": "Spanish potato tortilla",
+          "url": "https://www.tesco.com/recipes/en-GB/recipe/spanish-potato-tortilla/cooking"
+        }
+      ]
+    },
+    {
+      "recipe_id": "R06",
+      "name": "Макароны с томатами и сыром",
+      "servings": 2,
+      "cooking_time": 25,
+      "instructions": [
+        "Отварить макароны в воде по инструкции на упаковке; соль добавить при желании.",
+        "Нарезать томаты и тушить до мягкости с небольшим количеством воды либо с растительным маслом при наличии.",
+        "Смешать макароны с томатами, добавить натёртый сыр и прогреть под крышкой до расплавления."
+      ],
+      "sources": [
+        {
+          "title": "Creamy cheese & tomato macaroni",
+          "url": "https://www.bbcgoodfood.com/recipes/creamy-cheese-tomato-macaroni"
+        }
+      ]
+    },
+    {
+      "recipe_id": "R07",
+      "name": "Макароны с горошком и кукурузой",
+      "servings": 2,
+      "cooking_time": 25,
+      "instructions": [
+        "Отварить макароны в воде, при желании посолить.",
+        "Горошек и кукурузу отварить до готовности, если они сырые или замороженные; консервированные отцедить.",
+        "Смешать овощи с макаронами и прогреть с небольшим количеством воды.",
+        "При наличии добавить тёртый сыр и прогреть до расплавления."
+      ],
+      "sources": [
+        {
+          "title": "Creamy cheese & tomato macaroni",
+          "url": "https://www.bbcgoodfood.com/recipes/creamy-cheese-tomato-macaroni"
+        },
+        {
+          "title": "Peas and corn pilau rice",
+          "url": "https://www.bhf.org.uk/informationsupport/support/healthy-living/healthy-eating/recipe-finder/peas-and-corn-pilau-rice"
+        }
+      ]
+    },
+    {
+      "recipe_id": "R08",
+      "name": "Картофельно-морковные оладьи",
+      "servings": 2,
+      "cooking_time": 30,
+      "instructions": [
+        "Очистить и натереть картофель и морковь, отжать лишнюю жидкость.",
+        "Добавить яйцо, при желании соль, перемешать.",
+        "Выкладывать небольшие тонкие оладьи на сковороду с растительным маслом.",
+        "Готовить с обеих сторон на умеренном огне до полной готовности овощей и яйца."
+      ],
+      "sources": [
+        {
+          "title": "Raggmunk",
+          "url": "https://www.bbcgoodfood.com/recipes/raggmunk"
+        }
+      ]
+    },
+    {
+      "recipe_id": "R09",
+      "name": "Рис с томатами",
+      "servings": 2,
+      "cooking_time": 30,
+      "instructions": [
+        "Отварить рис в воде.",
+        "Нарезать лук и томаты.",
+        "Припустить лук с водой либо с растительным маслом при наличии, добавить томаты и тушить до мягкости.",
+        "Добавить рис, при желании соль, перемешать и прогреть."
+      ],
+      "sources": [
+        {
+          "title": "Mexican rice",
+          "url": "https://www.bbcgoodfood.com/recipes/mexican-tomato-rice"
+        }
+      ]
+    },
+    {
+      "recipe_id": "R10",
+      "name": "Омлет с кукурузой и сыром",
+      "servings": 2,
+      "cooking_time": 15,
+      "instructions": [
+        "Подготовить кукурузу: сырую или замороженную отварить до готовности, консервированную отцедить.",
+        "Взбить яйца, при желании посолить, добавить кукурузу и тёртый сыр.",
+        "Выложить на антипригарную сковороду, при наличии смазанную маслом.",
+        "Готовить под крышкой на слабом огне до полного схватывания яиц."
+      ],
+      "sources": [
+        {
+          "title": "Cheese omelette",
+          "url": "https://www.bbcgoodfood.com/recipes/cheese-omelette"
+        },
+        {
+          "title": "Cheesy corn cakes",
+          "url": "https://www.bbcgoodfood.com/recipes/1558/cheesy-corn-cakes"
+        }
+      ]
+    }
+  ],
+  "recipe_ingredients": [
+    {
+      "recipe_id": "R01",
+      "product_id": "P01",
+      "quantity": 150,
+      "unit": "г",
+      "required": true
+    },
+    {
+      "recipe_id": "R01",
+      "product_id": "P02",
+      "quantity": 2,
+      "unit": "шт.",
+      "required": true
+    },
+    {
+      "recipe_id": "R02",
+      "product_id": "P01",
+      "quantity": 150,
+      "unit": "г",
+      "required": true
+    },
+    {
+      "recipe_id": "R02",
+      "product_id": "P03",
+      "quantity": 1,
+      "unit": "шт.",
+      "required": true
+    },
+    {
+      "recipe_id": "R02",
+      "product_id": "P04",
+      "quantity": 1,
+      "unit": "шт.",
+      "required": true
+    },
+    {
+      "recipe_id": "R02",
+      "product_id": "P05",
+      "quantity": 5,
+      "unit": "г",
+      "required": false
+    },
+    {
+      "recipe_id": "R03",
+      "product_id": "P01",
+      "quantity": 150,
+      "unit": "г",
+      "required": true
+    },
+    {
+      "recipe_id": "R03",
+      "product_id": "P06",
+      "quantity": 50,
+      "unit": "г",
+      "required": true
+    },
+    {
+      "recipe_id": "R03",
+      "product_id": "P07",
+      "quantity": 50,
+      "unit": "г",
+      "required": true
+    },
+    {
+      "recipe_id": "R04",
+      "product_id": "P01",
+      "quantity": 150,
+      "unit": "г",
+      "required": true
+    },
+    {
+      "recipe_id": "R04",
+      "product_id": "P03",
+      "quantity": 1,
+      "unit": "шт.",
+      "required": true
+    },
+    {
+      "recipe_id": "R04",
+      "product_id": "P08",
+      "quantity": 30,
+      "unit": "г",
+      "required": true
+    },
+    {
+      "recipe_id": "R04",
+      "product_id": "P05",
+      "quantity": 5,
+      "unit": "г",
+      "required": false
+    },
+    {
+      "recipe_id": "R05",
+      "product_id": "P09",
+      "quantity": 300,
+      "unit": "г",
+      "required": true
+    },
+    {
+      "recipe_id": "R05",
+      "product_id": "P02",
+      "quantity": 3,
+      "unit": "шт.",
+      "required": true
+    },
+    {
+      "recipe_id": "R05",
+      "product_id": "P04",
+      "quantity": 50,
+      "unit": "г",
+      "required": true
+    },
+    {
+      "recipe_id": "R05",
+      "product_id": "P13",
+      "quantity": 20,
+      "unit": "мл",
+      "required": true
+    },
+    {
+      "recipe_id": "R05",
+      "product_id": "P14",
+      "quantity": 2,
+      "unit": "г",
+      "required": false
+    },
+    {
+      "recipe_id": "R06",
+      "product_id": "P10",
+      "quantity": 160,
+      "unit": "г",
+      "required": true
+    },
+    {
+      "recipe_id": "R06",
+      "product_id": "P11",
+      "quantity": 200,
+      "unit": "г",
+      "required": true
+    },
+    {
+      "recipe_id": "R06",
+      "product_id": "P12",
+      "quantity": 60,
+      "unit": "г",
+      "required": true
+    },
+    {
+      "recipe_id": "R06",
+      "product_id": "P13",
+      "quantity": 10,
+      "unit": "мл",
+      "required": false
+    },
+    {
+      "recipe_id": "R06",
+      "product_id": "P14",
+      "quantity": 2,
+      "unit": "г",
+      "required": false
+    },
+    {
+      "recipe_id": "R07",
+      "product_id": "P10",
+      "quantity": 160,
+      "unit": "г",
+      "required": true
+    },
+    {
+      "recipe_id": "R07",
+      "product_id": "P06",
+      "quantity": 60,
+      "unit": "г",
+      "required": true
+    },
+    {
+      "recipe_id": "R07",
+      "product_id": "P07",
+      "quantity": 60,
+      "unit": "г",
+      "required": true
+    },
+    {
+      "recipe_id": "R07",
+      "product_id": "P12",
+      "quantity": 40,
+      "unit": "г",
+      "required": false
+    },
+    {
+      "recipe_id": "R07",
+      "product_id": "P14",
+      "quantity": 2,
+      "unit": "г",
+      "required": false
+    },
+    {
+      "recipe_id": "R08",
+      "product_id": "P09",
+      "quantity": 250,
+      "unit": "г",
+      "required": true
+    },
+    {
+      "recipe_id": "R08",
+      "product_id": "P03",
+      "quantity": 100,
+      "unit": "г",
+      "required": true
+    },
+    {
+      "recipe_id": "R08",
+      "product_id": "P02",
+      "quantity": 1,
+      "unit": "шт.",
+      "required": true
+    },
+    {
+      "recipe_id": "R08",
+      "product_id": "P13",
+      "quantity": 20,
+      "unit": "мл",
+      "required": true
+    },
+    {
+      "recipe_id": "R08",
+      "product_id": "P14",
+      "quantity": 2,
+      "unit": "г",
+      "required": false
+    },
+    {
+      "recipe_id": "R09",
+      "product_id": "P01",
+      "quantity": 150,
+      "unit": "г",
+      "required": true
+    },
+    {
+      "recipe_id": "R09",
+      "product_id": "P11",
+      "quantity": 200,
+      "unit": "г",
+      "required": true
+    },
+    {
+      "recipe_id": "R09",
+      "product_id": "P04",
+      "quantity": 50,
+      "unit": "г",
+      "required": true
+    },
+    {
+      "recipe_id": "R09",
+      "product_id": "P13",
+      "quantity": 10,
+      "unit": "мл",
+      "required": false
+    },
+    {
+      "recipe_id": "R09",
+      "product_id": "P14",
+      "quantity": 2,
+      "unit": "г",
+      "required": false
+    },
+    {
+      "recipe_id": "R10",
+      "product_id": "P02",
+      "quantity": 3,
+      "unit": "шт.",
+      "required": true
+    },
+    {
+      "recipe_id": "R10",
+      "product_id": "P07",
+      "quantity": 80,
+      "unit": "г",
+      "required": true
+    },
+    {
+      "recipe_id": "R10",
+      "product_id": "P12",
+      "quantity": 50,
+      "unit": "г",
+      "required": true
+    },
+    {
+      "recipe_id": "R10",
+      "product_id": "P13",
+      "quantity": 5,
+      "unit": "мл",
+      "required": false
+    },
+    {
+      "recipe_id": "R10",
+      "product_id": "P14",
+      "quantity": 2,
+      "unit": "г",
+      "required": false
+    }
+  ]
+}

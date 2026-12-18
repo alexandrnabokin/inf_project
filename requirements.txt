@@ -1,0 +1,14 @@
+# Frontend
+streamlit==1.68.0
+Pillow>=10.0
+requests>=2.32
+
+# Backend API
+# FastAPI 0.109 и uvicorn 0.27 несовместимы со Streamlit 1.68:
+# ему нужны starlette>=0.46 и uvicorn>=0.30.
+fastapi==0.168.1
+uvicorn==0.58.0
+python-multipart
+
+openai>=1.55,<3
+colorama
