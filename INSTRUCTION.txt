@@ -4,7 +4,7 @@ AI Kitchen · Быстрый запуск на Windows 11 x64
 Подготовка
 ----------
 Установите Python 3.11 x64. Распакуйте весь архив в C:\Kitchen
-или другую папку. Оставьте START.bat, wheels и assets рядом с app.py.
+или другую папку. Оставьте START.bat и wheels рядом с app.py.
 
 Запуск
 ------

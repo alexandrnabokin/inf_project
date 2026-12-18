@@ -68,7 +68,7 @@ ollama list
 
 | Компонент | Назначение |
 | --- | --- |
-| [app.py](app.py) и [assets](assets/) | Пять экранов Streamlit, стили и иллюстрация |
+| [app.py](app.py) | Пять экранов Streamlit и стили |
 | [catalog.py](catalog.py) | Клиент для запросов из интерфейса к API |
 | [main.py](main.py) и [app/schemas.py](app/schemas.py) | Сервер FastAPI и схемы данных |
 | [recipe_selector.py](recipe_selector.py) | Фильтрация и сортировка рецептов |
